@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Trilha Web: HTML, CSS e JavaScript</title>
+    <meta
+      name="description"
+      content="Trilha de estudos interativa de HTML, CSS e JavaScript."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div
+      id="erro"
+      hidden
+      style="
+        padding: 16px 20px;
+        background: #b42318;
+        color: #fff;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+        text-align: center;
+      "
+    >
+      ⚠️ Não encontrei estes arquivos: <b id="falta"></b>.<br />
+      Coloque <b>index.html, style.css, data.js e app.js</b> na mesma pasta, com
+      esses nomes exatos, e abra o <b>index.html</b> no navegador (Chrome, Edge
+      ou Firefox).
+    </div>
+    <div id="sp"></div>
+    <button id="tg" aria-label="Alternar tema">🌓</button>
+    <div id="toast"></div>
+
+    <div class="scr" id="s-inicio">
+      <nav class="nav">
+        <div class="w">
+          <a class="logo" href="#inicio" data-to="topo"
+            >&lt;<b>Trilha</b>Web/&gt;</a
+          >
+          <div class="links">
+            <a href="#inicio" data-to="trilha">Trilha</a>
+            <a href="#inicio" data-to="regra">Como funciona</a>
+            <a href="#inicio" data-to="camadas">Camadas</a>
+            <a href="#inicio" data-to="faq">Dúvidas</a>
+          </div>
+          <a class="btn pr" href="#html">Começar</a>
+        </div>
+      </nav>
+
+      <header class="hero" id="topo">
+        <div class="w">
+          <div class="term"><i>$</i><span id="tp"></span></div>
+          <h1>Aprenda a criar sites em <em id="ty"></em></h1>
+          <p>
+            Uma trilha guiada, com aulas curtas, que começa no HTML, passa pelo
+            CSS e termina no JavaScript. Um passo de cada vez.
+          </p>
+          <div class="cta">
+            <a class="btn pr" href="#html">Começar pelo HTML ▶</a>
+            <a class="btn g" href="#inicio" data-to="trilha">Ver a trilha</a>
+          </div>
+          <div class="stats rv">
+            <div><b id="st1" data-n="63">63</b>aulas</div>
+            <div><b data-n="3">3</b>partes</div>
+            <div><b data-n="3">3</b>laboratórios</div>
+          </div>
+        </div>
+        <div class="pk" data-pk></div>
+      </header>
+
+      <main>
+        <section class="sec" id="trilha">
+          <div class="w">
+            <span class="eb">a trilha completa</span>
+            <h2>Três partes, uma ordem.</h2>
+            <p class="lead">
+              Cada parte abre quando você termina a anterior. Toque em “Ver
+              temas” para ver o que cada uma ensina.
+            </p>
+            <div class="road" id="hc"></div>
+          </div>
+        </section>
+
+        <section class="sec alt" id="regra">
+          <div class="w two">
+            <div class="rv">
+              <span class="eb">como funciona</span>
+              <h2>Aula concluída, próxima liberada.</h2>
+              <ol class="stp">
+                <li>
+                  <b>1</b
+                  ><span
+                    >Comece pelo <strong>HTML</strong>. O CSS e o JavaScript
+                    ficam trancados.</span
+                  >
+                </li>
+                <li>
+                  <b>2</b
+                  ><span
+                    >Conclua cada aula para <strong>liberar a seguinte</strong>.
+                    Não dá para pular.</span
+                  >
+                </li>
+                <li>
+                  <b>3</b
+                  ><span
+                    >Termine a parte e a <strong>próxima abre</strong>.</span
+                  >
+                </li>
+              </ol>
+            </div>
+            <div class="dm rv" id="dm"></div>
+          </div>
+        </section>
+
+        <section class="sec" id="camadas">
+          <div class="w">
+            <span class="eb">as três linguagens juntas</span>
+            <h2>Monte uma página em camadas.</h2>
+            <p class="lead">
+              Ligue e desligue cada linguagem e veja o que ela faz.
+            </p>
+            <div class="ly rv" id="ly"></div>
+          </div>
+        </section>
+
+        <section class="sec alt" id="faq">
+          <div class="w">
+            <span class="eb">dúvidas</span>
+            <h2>Perguntas rápidas</h2>
+            <div class="faq rv">
+              <details>
+                <summary>Preciso seguir a ordem?</summary>
+                <p>
+                  Sim. Primeiro o HTML, depois o CSS e por último o JavaScript.
+                  Dentro de cada parte, a aula seguinte só abre quando você
+                  conclui a anterior.
+                </p>
+              </details>
+              <details>
+                <summary>Meu progresso fica salvo?</summary>
+                <p>
+                  Fica guardado no navegador deste aparelho. Para recomeçar, use
+                  o botão “Reiniciar progresso” no fim da página.
+                </p>
+              </details>
+              <details>
+                <summary>O que eu consigo praticar?</summary>
+                <p>
+                  Cada parte tem um laboratório: tags no HTML, uma caixa com
+                  controles no CSS e uma lista de tarefas no JavaScript.
+                </p>
+              </details>
+              <details>
+                <summary>Funciona no celular?</summary>
+                <p>
+                  Sim. A página se adapta a celulares, tablets, notebooks e
+                  telas grandes.
+                </p>
+              </details>
+              <details>
+                <summary>Dá para usar o teclado?</summary>
+                <p>
+                  Dentro das aulas, as setas ← e → trocam de aula. A próxima só
+                  abre se a atual estiver concluída.
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section class="sec">
+          <div class="w">
+            <div class="endbox rv">
+              <h2>Pronto para a primeira linha de código?</h2>
+              <p class="lead" style="margin: 0 auto 20px">
+                Comece agora pela Aula 1 de HTML.
+              </p>
+              <a class="btn pr" href="#html">Começar pelo HTML ▶</a>
+              <p class="rs">
+                <button class="btn g" id="rs">↺ Reiniciar progresso</button>
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>Bons estudos! 🚀</footer>
+    </div>
+
+    <div class="scr" id="s-lang"></div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+    <script>
+      // aviso amigável se faltar algum arquivo ao lado do index.html
+      window.addEventListener("load", function () {
+        var falta = [];
+        var telas = document.querySelectorAll(".scr");
+        var semCss =
+          telas.length > 0 &&
+          Array.prototype.every.call(telas, function (e) {
+            return getComputedStyle(e).display !== "none";
+          });
+        if (semCss) falta.push("style.css");
+        if (typeof P === "undefined") falta.push("data.js");
+        if (typeof route === "undefined") falta.push("app.js");
+        if (falta.length) {
+          document.getElementById("falta").textContent = falta.join(", ");
+          document.getElementById("erro").hidden = false;
+        }
+      });
+    </script>
+  </body>
+</html>
